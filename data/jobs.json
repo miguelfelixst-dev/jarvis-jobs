@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T10:32:26.468424+00:00",
-  "count": 1,
+  "updated_at": "2026-11-29T19:20:51.999647+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Prospector B2B com IA e automação para captar hotéis, quiosques e agências",
-      "description": "Estou contratando um prospector B2B freelancer para um projeto inicial de captação de parceiros para uma plataforma de turismo. O prospector não vende viagens: capta quiosques, hotéis/pousadas e agências para entrarem na plataforma. O argumento principal é risco zero para o anfitrião: sem mensalidade, com pagamento de comissão à plataforma apenas quando o hóspede converte. Toda abordagem deve começar por esse argumento. O freelancer deve usar IA e automação para prospectar, mas enviar as mensagens manualmente. IA para encontrar e qualificar leads, escrever, lembrar e reportar; humano para revisar e enviar. Não aceito disparos em massa. O que o freelancer vai fazer - Mapear anfitriões no Google Maps, Instagram, Booking/Airbnb, Tripadvisor e associações de turismo, por região-alvo. - Qualificar fluxo de hóspedes, existência de site e reservas e identificar quem decide. - Abordar o decisor ",
-      "url": "https://www.99freelas.com.br/project/prospector-b2b-com-ia-e-automacao-para-captar-hoteis-quiosques-e-agencias-801780?fs=t",
-      "date": null,
-      "tags": [
-        "automação"
-      ],
-      "score": 81,
-      "category": "Automações simples",
-      "meta": {
-        "competition": 5,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 5 Interessados: 5 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (5) Todas Aceita Rejeitadas Aguardando avaliação Plaucius V. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

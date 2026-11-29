@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T20:59:12.544730+00:00",
-  "count": 0,
+  "updated_at": "2026-11-29T02:10:47.467901+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,26 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Capa completa de livro impresso 16x23 cm e e-book de suspense psicológico",
+      "description": "Busco designer editorial ou capista com experiência comprovada em capas de livros para desenvolver a capa completa de um romance de suspense psicológico: versão impressa (16x23 cm), com frente, lombada, contracapa e orelhas; capa digital (e-book/Amazon KDP); mockups promocionais e arquivos editáveis. 1. Fase 1 - Três propostas de capa frontal Após a contratação no 99Freelas, entregar 3 propostas distintas, todas com título, subtítulo e nome do autor: - Proposta 1: baseada na composição, estrutura visual e hierarquia tipográfica de referência enviada no briefing, sem copiá-la. - Proposta 2: conceitual/narrativa, baseada nos temas centrais, símbolos, premissa e tensão psicológica da história. - Proposta 3: criação autoral 100% original, com liberdade criativa dentro do gênero e do universo da obra. - Restrições: não usar vultos, silhuetas ou figuras humanas, veículos, plágio, cópias de cap",
+      "url": "https://www.99freelas.com.br/project/capa-completa-de-livro-impresso-16x23-cm-e-e-book-de-suspense-psicologico-801752?fs=t",
+      "date": null,
+      "tags": [
+        "pdf",
+        "arquivo",
+        "arquivos"
+      ],
+      "score": 76,
+      "category": "Conversão de arquivos",
+      "meta": {
+        "competition": 7,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 7 Interessados: 8 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (7) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

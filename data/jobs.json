@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T21:19:32.324880+00:00",
-  "count": 1,
+  "updated_at": "2026-12-02T17:29:57.229917+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,26 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Envio de 02 arquivos da SEFIP",
-      "description": "Preciso de um serviço avulso e rápido de transmissão de 2 arquivos SEFIP Sem Movimento (competências 12/2020 e 01/2021) pelo Conectividade Social ICP V2, utilizando o e-CNPJ do seu escritório como responsável pela entrega. Contexto do pedido: - Empresa declarante: ME - Tipo de declaração: GFIP/SEFIP Sem Movimento (Código 115 - Ausência de Fato Gerador) - Motivo: Meu CNPJ está atualmente com status Inapto por omissão de declarações, o que impede a emissão de um e-CNPJ próprio para outorgar procuração ao meu e-CPF. - O que preciso: Apenas o envio dos 2 arquivos no Conectividade Social. Posso te enviar os dados da empresa e os arquivos .SFP. Também preciso do envio dos 2 protocolos/comprovantes de transmissão (PDF/XML) para mim. Atividades do cliente nesse projeto: Última visualização: hoje às 17:16",
-      "url": "https://www.99freelas.com.br/project/envio-de-02-arquivos-da-sefip-802348?fs=t",
-      "date": null,
-      "tags": [
-        "arquivo",
-        "arquivos",
-        "pdf"
-      ],
-      "score": 89,
-      "category": "Conversão de arquivos",
-      "meta": {
-        "competition": 8,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 8 Interessados: 10 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (8) Todas Aceita Rejeitadas Aguardando avaliação Gabriel D. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

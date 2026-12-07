@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T02:36:12.899684+00:00",
-  "count": 1,
+  "updated_at": "2026-12-07T13:40:02.815420+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Assistente Virtual e Suporte Administrativo – Digitação e Atendimento ao Cl",
-      "description": "Sou formada em Pedagogia e ofereço serviços de assistente virtual e suporte administrativo. Tenho facilidade com digitação, escrita, organização de informações, atendimento ao cliente, pesquisas na internet e elaboração de textos e documentos. Sou responsável, dedicada, organizada e comprometida com a qualidade do trabalho e o cumprimento dos prazos. Tenho disponibilidade para trabalhos on-line e estou pronta para aprender novas ferramentas e desenvolver novas habilidades. Arquivos anexados: Entre ou Cadastre-se para ver os arquivos anexados.",
-      "url": "https://www.99freelas.com.br/project/assistente-virtual-e-suporte-administrativo-ndash-digitacao-e-atendimento-ao-cl-803485?fs=t",
-      "date": null,
-      "tags": [
-        "digitação"
-      ],
-      "score": 84,
-      "category": "Extração e organização de dados",
-      "meta": {
-        "competition": 0,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 0 Interessados: 0 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (0) Todas Aceita Rejeitadas Aguardando avaliação Nenhuma proposta foi encontrada. Projetos semelhantes no 99Freelas Criação e configuração de contas de e-mail no Gmail e Outlook - Estamos buscando um freelancer organizado, ágil e responsável para realizar um serviço de criação e configuração de contas de e-mail nas plataformas... Suporte administrativo remoto - Preciso de uma profissional organizada, que possa me auxiliar em diversas demandas da área administrativa. O trabalho é 100% remoto, e a pessoa precisa ser proativa e ter facilidade e... Assistente administrativo-jurídico para levantamento de documentos - Busco profissional experiente, organizado, proativo e resolutivo para conduzir um projeto de levantamento, obtenção e organização de documentos solicitados por um escrit... Assistente virtual para cadastro e atualização de dados - Estamos em busca de um assistente virtual freelancer para atuar no cadastro e na atualização de informações em sistemas, planilhas e plataformas online. O profissional s... Agendamento de visitas com clientes da carteira - Procuro uma assistente virtual para agendar visitas com clientes que já fazem parte da minha carteira de seguros. Eu forneço a lista, a mensagem de apresentação e os hor... @2014-2026 99Freelas. Todos os direitos reservados. Termos de uso",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

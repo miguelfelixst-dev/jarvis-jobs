@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T15:35:11.906847+00:00",
-  "count": 0,
+  "updated_at": "2026-12-09T01:53:25.341661+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,25 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Ghostwriter para 10 e-books de 50 a 70 páginas, com diagramação ABNT",
+      "description": "Olá! Preciso de um orçamento para escrever 10 e-books diferentes, com 50 a 70 páginas cada. O que preciso: - Texto original, escrito por você (sem texto gerado por IA). - Formatação e diagramação no padrão ABNT, com espaço para ficha catalográfica e ISBN. - Cessão total dos direitos autorais, por contrato. Os temas eu envio depois de fechar. Na proposta, me diga por favor: o valor total para os 10 e-books (e o valor por e-book), o prazo de entrega e o que está incluso. Habilidades desejadas: Diagramação eBooks Redação de Conteúdo",
+      "url": "https://www.99freelas.com.br/project/ghostwriter-para-10-e-books-de-50-a-70-paginas-com-diagramacao-abnt-803993?fs=t",
+      "date": null,
+      "tags": [
+        "e-book",
+        "ebook"
+      ],
+      "score": 71,
+      "category": "Produtos digitais",
+      "meta": {
+        "competition": 8,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 8 Interessados: 15 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (8) Todas Aceita Rejeitadas Aguardando avaliação Filipe A. Top Freelancer Plus Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

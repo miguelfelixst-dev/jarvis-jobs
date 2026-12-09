@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:53:25.341661+00:00",
+  "updated_at": "2026-12-09T14:58:00.556843+00:00",
   "count": 1,
   "errors": [],
   "rules": {
@@ -19,20 +19,23 @@
   "jobs": [
     {
       "source": "99Freelas",
-      "title": "Ghostwriter para 10 e-books de 50 a 70 páginas, com diagramação ABNT",
-      "description": "Olá! Preciso de um orçamento para escrever 10 e-books diferentes, com 50 a 70 páginas cada. O que preciso: - Texto original, escrito por você (sem texto gerado por IA). - Formatação e diagramação no padrão ABNT, com espaço para ficha catalográfica e ISBN. - Cessão total dos direitos autorais, por contrato. Os temas eu envio depois de fechar. Na proposta, me diga por favor: o valor total para os 10 e-books (e o valor por e-book), o prazo de entrega e o que está incluso. Habilidades desejadas: Diagramação eBooks Redação de Conteúdo",
-      "url": "https://www.99freelas.com.br/project/ghostwriter-para-10-e-books-de-50-a-70-paginas-com-diagramacao-abnt-803993?fs=t",
+      "title": "Gravação de curso online de Excel para iniciantes",
+      "description": "Buscamos PROFESSOR ESPECIALISTA EM EXCEL para desenvolver e gravar um curso de Excel Básico para iniciantes, com aulas curtas, práticas, didáticas e sem enrolação. TÍTULO DO CURSO: Excel Básico: Curso de Excel para Iniciantes (DIRETO AO PONTO) - Conteúdo: autonomia para o especialista definir a grade curricular. - Carga horária: 2 horas (mínimo). - Público-alvo: pessoas sem conhecimento prévio de Excel. - Gravação de tela com narração. - Sem necessidade de aparecer na câmera. - Edição básica: apenas cortes de erros e pausas. - Conteúdo objetivo, sem explicações desnecessárias. - Disponibilização das planilhas e exercícios utilizados nas aulas. REQUISITOS: - Domínio de Excel e boa didática. - Áudio claro e gravação de tela em Full HD. - Capacidade de ensinar do absoluto zero. PARA SE CANDIDATAR: - Ser especialista em Excel, com experiência prática comprovada. - Enviar portfólio ou exemplo",
+      "url": "https://www.99freelas.com.br/project/gravacao-de-curso-online-de-excel-para-iniciantes-804105?fs=t",
       "date": null,
       "tags": [
-        "e-book",
-        "ebook"
+        "excel",
+        "planilha",
+        "planilhas",
+        "vba",
+        "power query"
       ],
-      "score": 71,
-      "category": "Produtos digitais",
+      "score": 97,
+      "category": "Excel e planilhas",
       "meta": {
-        "competition": 8,
+        "competition": 4,
         "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 8 Interessados: 15 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (8) Todas Aceita Rejeitadas Aguardando avaliação Filipe A. Top Freelancer Plus Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 4 Interessados: 5 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (4) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
         "status": "Aberto"
       }
     }

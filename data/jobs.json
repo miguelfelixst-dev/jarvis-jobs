@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T12:04:11.272523+00:00",
-  "count": 0,
+  "updated_at": "2026-12-12T05:55:26.444379+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,24 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Cadastro de pessoa física para retirada de mercadoria - GRU Airport",
+      "description": "Procuro um profissional com experiência no portal CMS do Terminal de Cargas do Aeroporto de Guarulhos. Preciso realizar meu cadastro como pessoa física, pois desejo retirar pessoalmente minha mercadoria importada. O serviço deverá incluir: - Cadastro e habilitação como pessoa física no portal. - Orientação sobre a documentação necessária. - Agendamento para retirada da mercadoria. - Orientação sobre os procedimentos de retirada. Busco um profissional que tenha experiência nesse processo e disponibilidade imediata. Habilidades desejadas: Imposto Aduaneiros Serviços Alfandegários e Comércio Global",
+      "url": "https://www.99freelas.com.br/project/cadastro-de-pessoa-fisica-para-retirada-de-mercadoria-gru-airport-804746?fs=t",
+      "date": null,
+      "tags": [
+        "cadastro"
+      ],
+      "score": 84,
+      "category": "Extração e organização de dados",
+      "meta": {
+        "competition": 2,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 2 Interessados: 3 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (2) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

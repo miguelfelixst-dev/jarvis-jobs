@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T22:20:09.532400+00:00",
-  "count": 1,
+  "updated_at": "2026-12-13T10:00:29.213349+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,25 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Divulgação e vendas de produto digital – Helena Beauty Academy",
-      "description": "A Helena Beauty Academy é uma marca voltada à educação no segmento da beleza, especialmente à extensão de cílios. Nosso produto digital, Lash Classic, é uma apostila teórica de extensão de cílios fio a fio, composta por 8 módulos e 5 materiais bônus exclusivos. Buscamos profissionais com conhecimentos em marketing digital, divulgação de infoprodutos e estratégias de vendas. O objetivo é aumentar a visibilidade da marca, alcançar potenciais clientes e gerar vendas por meio de estratégias de divulgação. Já contamos com site próprio, identidade visual, redes sociais e materiais de divulgação, incluindo artes, legendas e roteiros. Buscamos pessoas comprometidas, comunicativas, criativas e com foco em resultados. Gostaríamos de conhecer as estratégias propostas pelo profissional, sua experiência e suas condições de trabalho. Habilidades desejadas: Facebook Marketing Marketing de Conteúdo Mark",
-      "url": "https://www.99freelas.com.br/project/divulgacao-e-vendas-de-produto-digital-ndash-helena-beauty-academy-804840?fs=t",
-      "date": null,
-      "tags": [
-        "produto digital",
-        "ebook"
-      ],
-      "score": 81,
-      "category": "Produtos digitais",
-      "meta": {
-        "competition": 2,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 2 Interessados: 2 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (2) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

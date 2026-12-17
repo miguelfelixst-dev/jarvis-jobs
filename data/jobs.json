@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:01:38.015302+00:00",
-  "count": 1,
+  "updated_at": "2026-12-17T00:13:21.541650+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Gravação de vídeo publicitário UGC para Facebook ADS",
-      "description": "Procuro uma mulher comunicativa e carismática para gravar um vídeo publicitário no estilo UGC (vídeo selfie). O objetivo é apresentar um projeto de renda extra pela internet, mostrando como é possível começar utilizando apenas o celular. Requisitos: - Gravação vertical (9:16). - Duração de 30 a 45 segundos. - Falar naturalmente, seguindo um roteiro fornecido. - Boa dicção e comunicação. - Gravação em ambiente bem iluminado. - Entregar o vídeo original, sem edição. O material será utilizado em campanhas publicitárias no Facebook e Instagram Ads. Interessadas devem enviar portfólio, valor cobrado e prazo de entrega. Atividades do cliente nesse projeto: Última visualização: hoje às 14:24",
-      "url": "https://www.99freelas.com.br/project/gravacao-de-video-publicitario-ugc-para-facebook-ads-805688?fs=t",
-      "date": null,
-      "tags": [
-        "ebook"
-      ],
-      "score": 71,
-      "category": "Produtos digitais",
-      "meta": {
-        "competition": 5,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 5 Interessados: 5 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (5) Todas Aceita Rejeitadas Aguardando avaliação David C. Top Freelancer Plus Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

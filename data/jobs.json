@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:19:12.492669+00:00",
+  "updated_at": "2026-12-18T21:11:44.677463+00:00",
   "count": 1,
   "errors": [],
   "rules": {
@@ -19,19 +19,19 @@
   "jobs": [
     {
       "source": "99Freelas",
-      "title": "Resolver erro de cadastro/habilitação na migração para NFS-e Nacional",
-      "description": "Preciso de um(a) contador(a) ou especialista fiscal com experiência em Prefeitura de Contagem/MG e no Sistema Nacional de NFS-e para resolver um erro cadastral com urgência. Contexto do problema: Minha empresa emitia notas fiscais normalmente pelo portal da Prefeitura de Contagem (MG). Porém, após a migração do sistema municipal para o Sistema Nacional de NFS-e, estou impedido de emitir notas. Ao tentar emitir uma NFS-e informando a data de competência e selecionando o prestador, o sistema retorna exatamente esta mensagem de erro: \"Mensagem do sistema: Na data de competência informada, o cadastro referente à inscrição [MEU CPF/CNPJ] não foi encontrado ou não está habilitado para emissão de notas fiscais eletrônicas dentre os municípios conveniados ao sistema nacional de NFS-e. Por favor, informe outra data de competência.\" O que preciso: - Diagnóstico e correção da divergência/pendência ",
-      "url": "https://www.99freelas.com.br/project/resolver-erro-de-cadastro-habilitacao-na-migracao-para-nfs-e-nacional-806084?fs=t",
+      "title": "Coordenação operacional de projetos de software e automação",
+      "description": "Somos uma empresa de software, automação e inteligência artificial, com equipe interna de desenvolvimento e projetos de clientes em andamento. Precisamos de um profissional experiente para conduzir a organização operacional e o acompanhamento das entregas. Importante sobre a contratação: buscamos um profissional individual para um piloto remoto de 30 dias, com atuação parcial. Temos um orçamento enxuto e limite financeiro fechado para esta frente. A quantidade de horas será negociada antes da contratação. Não buscamos dedicação integral nem uma implantação completa de PMO. O trabalho envolve: organizar prioridades e próximos entregáveis; acompanhar prazos, riscos e dependências; participar das reuniões necessárias com clientes; garantir que solicitações e decisões sejam traduzidas em trabalho executável; apoiar backlog, sprints, estimativas e capacidade; coordenar o acionamento dos espec",
+      "url": "https://www.99freelas.com.br/project/coordenacao-operacional-de-projetos-de-software-e-automacao-806153?fs=t",
       "date": null,
       "tags": [
-        "cadastro"
+        "automação"
       ],
-      "score": 69,
-      "category": "Extração e organização de dados",
+      "score": 86,
+      "category": "Automações simples",
       "meta": {
-        "competition": 11,
+        "competition": 3,
         "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 11 Interessados: 12 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (11) Todas Aceita Rejeitadas Aguardando avaliação Thiago Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 3 Interessados: 3 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (3) Todas Aceita Rejeitadas Aguardando avaliação Augusto M. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
         "status": "Aberto"
       }
     }

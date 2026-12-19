@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T18:30:03.993512+00:00",
-  "count": 0,
+  "updated_at": "2026-12-19T22:14:18.483687+00:00",
+  "count": 2,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,46 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Especialista em Pacote Office (Word e Excel) para organização de planilhas.",
+      "description": "Olá, Sou freelancer, focado em tarefas praticas de digitação, organização de dados e formatação no Word e Excel. Meu objetivo é ajudar você a economizar tempo com rotinas administrativas e deixar seus arquivos limpos, organizados e prontos para uso. Atividades do cliente nesse projeto: Última visualização: hoje às 18:01",
+      "url": "https://www.99freelas.com.br/project/especialista-em-pacote-office-word-e-excel-para-organizacao-de-planilhas-806292?fs=t",
+      "date": null,
+      "tags": [
+        "excel",
+        "planilha",
+        "planilhas"
+      ],
+      "score": 100,
+      "category": "Excel e planilhas",
+      "meta": {
+        "competition": 1,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação João G. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    },
+    {
+      "source": "99Freelas",
+      "title": "Apoio Administrativo | Digitação e Sistemas (TI)",
+      "description": "Se você precisa de alguém para resolver tarefas de digitação, cadastros ou organização de dados sem ter que ficar explicando tudo várias vezes, posso te ajudar. Tenho 3 anos de formação profissionalizante em TI e muita facilidade para pegar o jeito de novos sistemas, planilhas e rotinas rapidamente. Meu objetivo é simples: entender como você precisa que o trabalho seja feito e entregar tudo certo, organizado e no prazo, para você ganhar tempo para focar no que realmente importa no seu negócio. O que eu faço por você: Digitação e transcrição de textos, documentos, áudios e PDFs com revisão atenta. Cadastro e atualização de produtos, clientes e informações em planilhas ou sistemas (ERP/CRM). Organização e padronização de dados, arquivos e rotinas administrativas. Trabalho com seriedade, sigilo total com as suas informações e comunicação direta — sem sumir no meio do projeto. Me conta um po",
+      "url": "https://www.99freelas.com.br/project/apoio-administrativo-digitacao-e-sistemas-ti-806289?fs=t",
+      "date": null,
+      "tags": [
+        "digitação",
+        "organização de dados",
+        "cadastro"
+      ],
+      "score": 94,
+      "category": "Extração e organização de dados",
+      "meta": {
+        "competition": 1,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação João G. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

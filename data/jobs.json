@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T21:11:44.677463+00:00",
-  "count": 1,
+  "updated_at": "2026-12-19T00:36:36.276292+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Coordenação operacional de projetos de software e automação",
-      "description": "Somos uma empresa de software, automação e inteligência artificial, com equipe interna de desenvolvimento e projetos de clientes em andamento. Precisamos de um profissional experiente para conduzir a organização operacional e o acompanhamento das entregas. Importante sobre a contratação: buscamos um profissional individual para um piloto remoto de 30 dias, com atuação parcial. Temos um orçamento enxuto e limite financeiro fechado para esta frente. A quantidade de horas será negociada antes da contratação. Não buscamos dedicação integral nem uma implantação completa de PMO. O trabalho envolve: organizar prioridades e próximos entregáveis; acompanhar prazos, riscos e dependências; participar das reuniões necessárias com clientes; garantir que solicitações e decisões sejam traduzidas em trabalho executável; apoiar backlog, sprints, estimativas e capacidade; coordenar o acionamento dos espec",
-      "url": "https://www.99freelas.com.br/project/coordenacao-operacional-de-projetos-de-software-e-automacao-806153?fs=t",
-      "date": null,
-      "tags": [
-        "automação"
-      ],
-      "score": 86,
-      "category": "Automações simples",
-      "meta": {
-        "competition": 3,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 3 Interessados: 3 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (3) Todas Aceita Rejeitadas Aguardando avaliação Augusto M. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

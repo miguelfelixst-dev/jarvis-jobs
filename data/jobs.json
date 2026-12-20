@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T22:14:18.483687+00:00",
-  "count": 2,
+  "updated_at": "2026-12-20T01:06:32.764983+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -19,41 +19,19 @@
   "jobs": [
     {
       "source": "99Freelas",
-      "title": "Especialista em Pacote Office (Word e Excel) para organização de planilhas.",
-      "description": "Olá, Sou freelancer, focado em tarefas praticas de digitação, organização de dados e formatação no Word e Excel. Meu objetivo é ajudar você a economizar tempo com rotinas administrativas e deixar seus arquivos limpos, organizados e prontos para uso. Atividades do cliente nesse projeto: Última visualização: hoje às 18:01",
-      "url": "https://www.99freelas.com.br/project/especialista-em-pacote-office-word-e-excel-para-organizacao-de-planilhas-806292?fs=t",
+      "title": "Social Media, Criativos de Alta Conversão & Automação com IA (Claude Code)",
+      "description": "Olá! Sou Otávio Guarato, especialista em Marketing Digital, Criação de Criativos e Desenvolvimento/Automação com Claude e Claude Code. Ajudo empresas, food service (deliveries/restaurantes), e-commerces e negócios locais a vender mais unindo duas pontas que raramente andam juntas: visual que converte e tecnologia que escala o atendimento e as operações. O que eu entrego na prática: Criativos e Social Media (Foco em Conversão): Criação de artes para Instagram, Meta Ads e Google Ads com foco em atenção e cliques. Edição ágil de vídeos curtos (Reels, TikTok e Shorts) com ganchos visuais, legendagem dinâmica e ritmo para retenção. Planejamento editorial, roteiros e copywriting persuasivo para redes sociais e campanhas de tráfego pago. Experiência prática com food service, produtos digitais e achados/e-commerce (Canva, CapCut e ferramentas de geração visual/áudio com IA). Programação, Landing",
+      "url": "https://www.99freelas.com.br/project/social-media-criativos-de-alta-conversao-amp-automacao-com-ia-claude-code-806304?fs=t",
       "date": null,
       "tags": [
-        "excel",
-        "planilha",
-        "planilhas"
+        "automação"
       ],
-      "score": 100,
-      "category": "Excel e planilhas",
+      "score": 86,
+      "category": "Automações simples",
       "meta": {
         "competition": 1,
         "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação João G. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    },
-    {
-      "source": "99Freelas",
-      "title": "Apoio Administrativo | Digitação e Sistemas (TI)",
-      "description": "Se você precisa de alguém para resolver tarefas de digitação, cadastros ou organização de dados sem ter que ficar explicando tudo várias vezes, posso te ajudar. Tenho 3 anos de formação profissionalizante em TI e muita facilidade para pegar o jeito de novos sistemas, planilhas e rotinas rapidamente. Meu objetivo é simples: entender como você precisa que o trabalho seja feito e entregar tudo certo, organizado e no prazo, para você ganhar tempo para focar no que realmente importa no seu negócio. O que eu faço por você: Digitação e transcrição de textos, documentos, áudios e PDFs com revisão atenta. Cadastro e atualização de produtos, clientes e informações em planilhas ou sistemas (ERP/CRM). Organização e padronização de dados, arquivos e rotinas administrativas. Trabalho com seriedade, sigilo total com as suas informações e comunicação direta — sem sumir no meio do projeto. Me conta um po",
-      "url": "https://www.99freelas.com.br/project/apoio-administrativo-digitacao-e-sistemas-ti-806289?fs=t",
-      "date": null,
-      "tags": [
-        "digitação",
-        "organização de dados",
-        "cadastro"
-      ],
-      "score": 94,
-      "category": "Extração e organização de dados",
-      "meta": {
-        "competition": 1,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação João G. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação João G. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
         "status": "Aberto"
       }
     }

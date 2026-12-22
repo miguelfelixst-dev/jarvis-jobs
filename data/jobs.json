@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T16:53:20.449684+00:00",
-  "count": 1,
+  "updated_at": "2026-12-22T22:04:29.038720+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Atendimento Comercial – Atendimento e Conversão de Leads pelo WhatsApp",
-      "description": "Descrição da vaga Buscamos um profissional para integrar o setor comercial da nossa agência, responsável pelo atendimento de leads recebidos pelo WhatsApp, com foco em relacionamento, negociação e fechamento de vendas. Responsabilidades - Atendimento ágil e personalizado via WhatsApp. - Qualificação de leads e identificação de necessidades. - Apresentação dos serviços da agência. - Envio de propostas comerciais. - Realização de follow-ups e recuperação de interessados. - Negociação e fechamento de vendas. - Organização e atualização das informações no CRM. Requisitos - Experiência com atendimento comercial e vendas pelo WhatsApp. - Excelente comunicação escrita e verbal. - Habilidade de negociação e contorno de objeções. - Organização, proatividade e comprometimento com metas. - Disponibilidade para atendimento em horário comercial. - Conhecimento em marketing digital será um diferencial",
-      "url": "https://www.99freelas.com.br/project/atendimento-comercial-ndash-atendimento-e-conversao-de-leads-pelo-whatsapp-806716?fs=t",
-      "date": null,
-      "tags": [
-        "conversão"
-      ],
-      "score": 75,
-      "category": "Conversão de arquivos",
-      "meta": {
-        "competition": 6,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 6 Interessados: 12 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (6) Todas Aceita Rejeitadas Aguardando avaliação Cauane C. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

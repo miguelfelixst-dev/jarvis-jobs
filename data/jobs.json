@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T17:27:02.802011+00:00",
-  "count": 1,
+  "updated_at": "2026-12-23T23:06:32.520291+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,24 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Consultoria em design, automação e tráfego pago com IA (São Paulo/SP)",
-      "description": "Buscamos profissional de consultoria em Design, Automação e Tráfego Pago (Google Ads e Meta Ads), com uso prático e corrente de Inteligência Artificial no dia a dia do trabalho. Informações do projeto: - Modalidade: consultoria (pessoa jurídica) - Formato: presencial, preferencialmente no escritório da Trainning Education Center (Av. Paulista, 2006, São Paulo/SP) - Escopo: apoio em design de peças/criativos, automações de marketing e vendas, e gestão/otimização de tráfego pago, com uso corrente de ferramentas de IA generativa nas entregas Principais atividades: - Criação e adaptação de peças de design com apoio de IA - Implementação de automações de marketing/vendas (ex.: fluxos de CRM, mensagens automáticas, integrações) - Gestão e otimização de campanhas de tráfego pago (Google Ads e Meta Ads) - Uso prático e corrente de ferramentas de IA generativa no dia a dia das entregas Buscamos p",
-      "url": "https://www.99freelas.com.br/project/consultoria-em-design-automacao-e-trafego-pago-com-ia-sao-paulo-sp-806927?fs=t",
-      "date": null,
-      "tags": [
-        "automação"
-      ],
-      "score": 81,
-      "category": "Automações simples",
-      "meta": {
-        "competition": 4,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 4 Interessados: 4 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (4) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

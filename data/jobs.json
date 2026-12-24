@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T23:06:32.520291+00:00",
-  "count": 0,
+  "updated_at": "2026-12-24T03:22:37.482143+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,26 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Assistente virtual para pedidos, planilhas e atendimento por 30 dias",
+      "description": "Preciso de um(a) assistente virtual para um projeto de 30 dias em uma representação comercial de insumos para cervejarias. Entregas do projeto - Planilha de clientes revisada e atualizada: cerca de [nº] cadastros - Pedidos do período lançados e acompanhados: cerca de [nº] - Mensagens de clientes respondidas por WhatsApp e e-mail, com modelos aprovados por mim - Relatório semanal com pedidos, entregas e pendências - Guia simples com o passo a passo da rotina, entregue no final Condições - Trabalho remoto, com horário organizado por você - Volume estimado: 160 horas no total - Pedidos lançados até o fim do dia útil em que chegarem - Acessos e orientações fornecidos no início Requisitos - Boa escrita em português - Prática com Excel ou Google Planilhas - Experiência com atendimento a clientes Na proposta, informe - Sua experiência com atendimento e planilhas - Um exemplo de trabalho parecid",
+      "url": "https://www.99freelas.com.br/project/assistente-virtual-para-pedidos-planilhas-e-atendimento-por-30-dias-807011?fs=t",
+      "date": null,
+      "tags": [
+        "planilha",
+        "planilhas",
+        "excel"
+      ],
+      "score": 86,
+      "category": "Excel e planilhas",
+      "meta": {
+        "competition": 14,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 14 Interessados: 47 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (14) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

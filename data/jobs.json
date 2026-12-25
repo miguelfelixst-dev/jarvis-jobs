@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:03:02.472051+00:00",
-  "count": 0,
+  "updated_at": "2026-12-25T19:54:51.873636+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,25 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Gestão de CRM e vendas no Kommo/amoCRM (São Paulo/SP)",
+      "description": "Empresa de educação corporativa (25+ anos, São Paulo/SP) busca profissional PJ para atuar como gestor de CRM e vendas, com foco em operação comercial no Kommo (amoCRM). Modalidade: consultoria (pessoa jurídica) Formato: presencial preferencialmente no escritório da empresa (Av. Paulista, São Paulo/SP). Remoto aceito. Duração: 30 dias iniciais, com possibilidade de renovação. ESCOPO DO TRABALHO: 1. Configuração e manutenção do CRM Kommo: pipelines, campos customizados, automações (Salesbots), distribuição de leads e permissões de acesso 2. Monitoramento de atendimentos da equipe de vendas (closers e SDRs): SLA de primeiro contato, tempo de resposta, follow-up e clientes sem retorno 3. Acompanhamento de performance comercial: conversão por etapa, pipeline por vendedor, oportunidades em risco e aging de leads 4. Configuração e auditoria de agentes de IA de pré-atendimento (SDR automatizado)",
+      "url": "https://www.99freelas.com.br/project/gestao-de-crm-e-vendas-no-kommo-amocrm-sao-paulo-sp-807151?fs=t",
+      "date": null,
+      "tags": [
+        "ocr",
+        "conversão"
+      ],
+      "score": 70,
+      "category": "Conversão de arquivos",
+      "meta": {
+        "competition": 12,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto. Envie sua proposta com valor mensal e detalhamento da experiência. Atividades do cliente nesse projeto: Última visualização: hoje às 11:48 Tem dúvidas? Faça uma pergunta . ou Enviar proposta Informações adicionais Categoria: Vendas & Marketing Subcategoria: Comercial Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 12 Interessados: 14 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (12) Todas Aceita Rejeitadas Aguardando avaliação Innocortech S. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }

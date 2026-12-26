@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:54:51.873636+00:00",
+  "updated_at": "2026-12-26T00:08:57.326452+00:00",
   "count": 1,
   "errors": [],
   "rules": {
@@ -19,20 +19,19 @@
   "jobs": [
     {
       "source": "99Freelas",
-      "title": "Gestão de CRM e vendas no Kommo/amoCRM (São Paulo/SP)",
-      "description": "Empresa de educação corporativa (25+ anos, São Paulo/SP) busca profissional PJ para atuar como gestor de CRM e vendas, com foco em operação comercial no Kommo (amoCRM). Modalidade: consultoria (pessoa jurídica) Formato: presencial preferencialmente no escritório da empresa (Av. Paulista, São Paulo/SP). Remoto aceito. Duração: 30 dias iniciais, com possibilidade de renovação. ESCOPO DO TRABALHO: 1. Configuração e manutenção do CRM Kommo: pipelines, campos customizados, automações (Salesbots), distribuição de leads e permissões de acesso 2. Monitoramento de atendimentos da equipe de vendas (closers e SDRs): SLA de primeiro contato, tempo de resposta, follow-up e clientes sem retorno 3. Acompanhamento de performance comercial: conversão por etapa, pipeline por vendedor, oportunidades em risco e aging de leads 4. Configuração e auditoria de agentes de IA de pré-atendimento (SDR automatizado)",
-      "url": "https://www.99freelas.com.br/project/gestao-de-crm-e-vendas-no-kommo-amocrm-sao-paulo-sp-807151?fs=t",
+      "title": "Coleta de dados imobiliários regionais",
+      "description": "Olá! Tenho interesse em realizar a pesquisa dos 50 condomínios em Maceió. Minha proposta é entregar um levantamento organizado, com atenção à precisão e à origem das informações. Para cada empreendimento, pretendo organizar: - Nome e endereço completo. - Localização exata com link do Google Maps. - Tipologias disponíveis. - Metragens dos imóveis. - Faixas de preços encontradas. - Estrutura de lazer e comodidades. - Fontes utilizadas para conferência das informações. O material será organizado em uma planilha padronizada, facilitando a análise da imobiliária e a utilização posterior dos dados. Também pretendo identificar informações que não estejam disponíveis publicamente, evitando preencher dados sem confirmação. Tenho disponibilidade para realizar uma primeira etapa de validação do formato antes de avançar com o levantamento completo. Gostaria de saber se vocês fornecem a lista dos 50 ",
+      "url": "https://www.99freelas.com.br/project/coleta-de-dados-imobiliarios-regionais-807177?fs=t",
       "date": null,
       "tags": [
-        "ocr",
-        "conversão"
+        "coleta de dados"
       ],
-      "score": 70,
-      "category": "Conversão de arquivos",
+      "score": 79,
+      "category": "Extração e organização de dados",
       "meta": {
-        "competition": 12,
+        "competition": 7,
         "competition_label": "propostas",
-        "budget": "Orçamento: Aberto. Envie sua proposta com valor mensal e detalhamento da experiência. Atividades do cliente nesse projeto: Última visualização: hoje às 11:48 Tem dúvidas? Faça uma pergunta . ou Enviar proposta Informações adicionais Categoria: Vendas & Marketing Subcategoria: Comercial Orçamento: Aberto Nível de experiência: Intermediário Visibilidade: Público Propostas: 12 Interessados: 14 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (12) Todas Aceita Rejeitadas Aguardando avaliação Innocortech S. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 7 Interessados: 11 Tempo restante: Valor Mínimo: R$ 30,00 Propostas (7) Todas Aceita Rejeitadas Aguardando avaliação Vandeilson F. Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
         "status": "Aberto"
       }
     }

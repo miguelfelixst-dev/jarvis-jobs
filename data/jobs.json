@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T10:25:37.586427+00:00",
-  "count": 1,
+  "updated_at": "2026-12-27T17:24:36.712927+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,25 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Aquisição de Arquivos e Projetos 3d em Siemens Nx para Plataforma Educacion",
-      "description": "Estamos desenvolvendo um software com fins pedagógicos voltado para estudantes que desejam aprender e se aprimorar no uso do Siemens NX. Para enriquecer o material e a base de estudos, buscamos profissionais ou projetistas que já tenham modelado peças e montagens no software Siemens NX e tenham interesse em licenciar ou vender seus arquivos nativos (.prt). Requisitos e escopo: - Disponibilizar arquivos 3D modelados originalmente em Siemens NX (arquivos nativos com árvore de projeto ou sólidos utilizáveis para estudo); - As peças podem variar entre componentes mecânicos simples, intermediários ou montagens mais complexas; - Todos os arquivos serão utilizados estritamente em ambiente interno de aprendizado para os alunos da plataforma, sem redistribuição ou comercialização avulsa para terceiros; - Informar no momento da proposta quais tipos de projetos você possui disponíveis, quantidade e",
-      "url": "https://www.99freelas.com.br/project/aquisicao-de-arquivos-e-projetos-3d-em-siemens-nx-para-plataforma-educacion-807359?fs=t",
-      "date": null,
-      "tags": [
-        "arquivo",
-        "arquivos"
-      ],
-      "score": 94,
-      "category": "Conversão de arquivos",
-      "meta": {
-        "competition": 1,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Especialista Visibilidade: Público Propostas: 1 Interessados: 1 Tempo restante: Valor Mínimo: R$ 70,00 Propostas (1) Todas Aceita Rejeitadas Aguardando avaliação Lucas F Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

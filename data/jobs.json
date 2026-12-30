@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:26:25.225288+00:00",
-  "count": 1,
+  "updated_at": "2026-12-30T17:42:49.869471+00:00",
+  "count": 0,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,25 +16,5 @@
       "GetNinjas"
     ]
   },
-  "jobs": [
-    {
-      "source": "99Freelas",
-      "title": "Identidade Visual e Templates em Psd para Canais de Video",
-      "description": "ENVIA SOMENTE PORTFÓLIO DO PRECISO ABAIXO, OUTROS SERÃO BLOQUEADOS! Buscamos um designer grafico experiente e especializado em identidade visual e pecas para canais de conteudo em video (YouTube, Reels e Shorts) para modernizar, harmonizar e suavizar um conjunto visual preexistente, implementando uma estetica limpa, leve e contemporanea. O projeto consiste no refinamento estatico e criacao de 13 arquivos editaveis em Adobe Photoshop (.PSD), preparados nos formatos horizontal (1920x1080) e vertical (1080x1920). Pecas a serem desenvolvidas/refinadas: - Logotipo adaptado: versao horizontal, versao quadrada (1:1) e assinatura simplificada; - Modelos de capas (thumbnails) para YouTube e Reels/Shorts; - Telas de abertura e encerramento (versoes horizontal e vertical); - Lower thirds e tarjas informativas de identificacao (versoes horizontal e vertical); - Cartelas de transicao e abertura de ca",
-      "url": "https://www.99freelas.com.br/project/identidade-visual-e-templates-em-psd-para-canais-de-video-807919?fs=t",
-      "date": null,
-      "tags": [
-        "arquivo",
-        "arquivos"
-      ],
-      "score": 61,
-      "category": "Conversão de arquivos",
-      "meta": {
-        "competition": 11,
-        "competition_label": "propostas",
-        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 11 Interessados: 13 Tempo restante: Valor Mínimo: R$ 50,00 Propostas (11) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
-        "status": "Aberto"
-      }
-    }
-  ]
+  "jobs": []
 }

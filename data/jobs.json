@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:36:57.225891+00:00",
-  "count": 0,
+  "updated_at": "2026-12-31T15:22:03.330856+00:00",
+  "count": 1,
   "errors": [],
   "rules": {
     "languages": [
@@ -16,5 +16,24 @@
       "GetNinjas"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "source": "99Freelas",
+      "title": "Recuperar conta do Facebook",
+      "description": "Bom dia! Gostaria de alguém que possa me ajudar a recuperar uma conta do Facebook que foi desabilitada! Atividades do cliente nesse projeto: Última visualização: hoje às 11:37",
+      "url": "https://www.99freelas.com.br/project/recuperar-conta-do-facebook-808086?fs=t",
+      "date": null,
+      "tags": [
+        "ebook"
+      ],
+      "score": 61,
+      "category": "Produtos digitais",
+      "meta": {
+        "competition": 11,
+        "competition_label": "propostas",
+        "budget": "Orçamento: Aberto Nível de experiência: Iniciante Visibilidade: Público Propostas: 11 Interessados: 12 Tempo restante: Valor Mínimo: R$ 60,00 Propostas (11) Todas Aceita Rejeitadas Aguardando avaliação Thiago B. Talent Freelancer novo Promovida Aceita Aceita Rejeitada Submetido:",
+        "status": "Aberto"
+      }
+    }
+  ]
 }
